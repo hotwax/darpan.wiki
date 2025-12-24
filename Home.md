@@ -2,23 +2,23 @@ Welcome to the darpan wiki!
 
 ## Project Guide
 
-- [code-map.md](code-map.md)
-- [java17-compatibility.md](build/java17-compatibility.md)
+- [code-map](code-map)
+- [java17-compatibility](build/java17-compatibility)
 
 ## Reconciliation
 
 Platform
-- [overview.md](reconciliation/platform/overview.md)
-- [security.md](reconciliation/platform/security.md)
-- [services.md](reconciliation/platform/services.md)
+- [overview](reconciliation/platform/overview)
+- [security](reconciliation/platform/security)
+- [services](reconciliation/platform/services)
 
 Data model
-- [entity-model.md](reconciliation/data-model/entity-model.md)
+- [entity-model](reconciliation/data-model/entity-model)
 
 POC
-- [overview.md](reconciliation/poc/overview.md)
-- [sample-data.md](reconciliation/poc/sample-data.md)
+- [overview](reconciliation/poc/overview)
+- [sample-data](reconciliation/poc/sample-data)
 
 Technology
-- [spark.md](reconciliation/technology/spark.md)
-- [drools.md](reconciliation/technology/drools.md)
+- [spark](reconciliation/technology/spark)
+- [drools](reconciliation/technology/drools)
