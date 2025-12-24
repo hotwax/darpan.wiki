@@ -2,23 +2,23 @@ Welcome to the darpan wiki!
 
 ## Project Guide
 
-- [code-map](https://github.com/hotwax/darpan/wiki/code-map)
-- [java17-compatibility](https://github.com/hotwax/darpan/wiki/build/java17-compatibility)
+- [code-map](https://github.com/hotwax/darpan.wiki/blob/master/code-map.md)
+- [java17-compatibility](https://github.com/hotwax/darpan.wiki/blob/master/build/java17-compatibility.md)
 
 ## Reconciliation
 
 Platform
-- [overview](https://github.com/hotwax/darpan/wiki/reconciliation/platform/overview)
-- [security](https://github.com/hotwax/darpan/wiki/reconciliation/platform/security)
-- [services](https://github.com/hotwax/darpan/wiki/reconciliation/platform/services)
+- [overview](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/platform/overview.md)
+- [security](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/platform/security.md)
+- [services](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/platform/services.md)
 
 Data model
-- [entity-model](https://github.com/hotwax/darpan/wiki/reconciliation/data-model/entity-model)
+- [entity-model](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/data-model/entity-model.md)
 
 POC
-- [overview](https://github.com/hotwax/darpan/wiki/reconciliation/poc/overview)
-- [sample-data](https://github.com/hotwax/darpan/wiki/reconciliation/poc/sample-data)
+- [overview](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/poc/overview.md)
+- [sample-data](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/poc/sample-data.md)
 
 Technology
-- [spark](https://github.com/hotwax/darpan/wiki/reconciliation/technology/spark)
-- [drools](https://github.com/hotwax/darpan/wiki/reconciliation/technology/drools)
+- [spark](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/technology/spark.md)
+- [drools](https://github.com/hotwax/darpan.wiki/blob/master/reconciliation/technology/drools.md)
