@@ -8,17 +8,17 @@ Welcome to the darpan wiki!
 ## Reconciliation
 
 Platform
-- [overview](https://github.com/hotwax/darpan/wiki/reconciliation/platform/overview)
-- [security](https://github.com/hotwax/darpan/wiki/reconciliation/platform/security)
-- [services](https://github.com/hotwax/darpan/wiki/reconciliation/platform/services)
+- [overview](https://github.com/hotwax/darpan/wiki/overview)
+- [security](https://github.com/hotwax/darpan/wiki/security)
+- [services](https://github.com/hotwax/darpan/wiki/services)
 
 Data model
-- [entity-model](https://github.com/hotwax/darpan/wiki/reconciliation/data-model/entity-model)
+- [entity-model](https://github.com/hotwax/darpan/wiki/entity-model)
 
 POC
-- [overview](https://github.com/hotwax/darpan/wiki/reconciliation/poc/overview)
-- [sample-data](https://github.com/hotwax/darpan/wiki/reconciliation/poc/sample-data)
+- [overview](https://github.com/hotwax/darpan/wiki/overview)
+- [sample-data](https://github.com/hotwax/darpan/wiki/sample-data)
 
 Technology
-- [spark](https://github.com/hotwax/darpan/wiki/reconciliation/technology/spark)
-- [drools](https://github.com/hotwax/darpan/wiki/reconciliation/technology/drools)
+- [spark](https://github.com/hotwax/darpan/wiki/spark)
+- [drools](https://github.com/hotwax/darpan/wiki/drools)
