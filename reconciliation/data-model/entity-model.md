@@ -9,6 +9,7 @@ are intentionally out of scope.
 - Darpan entities: `runtime/component/darpan/entity/DarpanEntities.xml`
 - DataDocument: `framework/entity/EntityEntities.xml`
 - SystemMessageRemote: `framework/entity/ServiceEntities.xml`
+- Enumeration: `framework/entity/BasicEntities.xml`
 
 ## Entity Relationship Diagram
 
@@ -26,6 +27,9 @@ erDiagram
 
     RULE_SET ||--o{ RULE : contains
     RULE_SET ||--o{ RECONCILIATION_RUN : concludes_with
+
+    MAPPING_DEFINITION ||--o{ MAPPING_MEMBER : defines
+    ENUMERATION ||--o{ MAPPING_MEMBER : identifies_system
 
 
     RECONCILIATION {
@@ -94,6 +98,30 @@ erDiagram
         string rule_type
         string expression
         string severity
+    }
+
+    MAPPING_DEFINITION {
+        string mapping_definition_id PK
+        string mapping_name
+        string description
+        datetime created_date
+        datetime last_updated_date
+    }
+
+    MAPPING_MEMBER {
+        string mapping_member_id PK
+        string mapping_definition_id FK
+        string system_enum_id FK
+        string source_field_name
+        string source_field_value
+        datetime created_date
+    }
+
+    ENUMERATION {
+        string enum_id PK
+        string enum_type_id
+        string enum_code
+        string description
     }
 ```
 
@@ -236,6 +264,35 @@ Defines conclusion logic for reconciliation runs.
 - `ruleType`
 - `expression`
 - `severity`
+
+### MappingDefinition (darpan.mapping.MappingDefinition)
+Defines a named mapping set for system-specific source fields/values.
+
+**Purpose**
+- Groups mapping entries under a stable name
+- Prevents duplicate mappings via `mappingName`
+
+**Key Fields**
+- `mappingDefinitionId`
+- `mappingName`
+- `description`
+- `createdDate`
+- `lastUpdatedDate`
+
+### MappingMember (darpan.mapping.MappingMember)
+Stores a single mapping entry tied to a definition and system enum.
+
+**Purpose**
+- Captures system-specific field/value pairs
+- Enables value translation by system
+
+**Key Fields**
+- `mappingMemberId`
+- `mappingDefinitionId`
+- `systemEnumId` (from `moqui.basic.Enumeration`)
+- `sourceFieldName`
+- `sourceFieldValue`
+- `createdDate`
 
 ## What Is Out of Scope (By Design)
 
