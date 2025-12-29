@@ -28,8 +28,8 @@ erDiagram
     RULE_SET ||--o{ RULE : contains
     RULE_SET ||--o{ RECONCILIATION_RUN : concludes_with
 
-    MAPPING_DEFINITION ||--o{ MAPPING_MEMBER : defines
-    ENUMERATION ||--o{ MAPPING_MEMBER : identifies_system
+    RECONCILIATION_MAPPING ||--o{ RECONCILIATION_MAPPING_MEMBER : defines
+    ENUMERATION ||--o{ RECONCILIATION_MAPPING_MEMBER : identifies_system
 
 
     RECONCILIATION {
@@ -100,20 +100,19 @@ erDiagram
         string severity
     }
 
-    MAPPING_DEFINITION {
-        string mapping_definition_id PK
+    RECONCILIATION_MAPPING {
+        string reconciliation_mapping_id PK
         string mapping_name
         string description
         datetime created_date
         datetime last_updated_date
     }
 
-    MAPPING_MEMBER {
+    RECONCILIATION_MAPPING_MEMBER {
         string mapping_member_id PK
-        string mapping_definition_id FK
+        string reconciliation_mapping_id FK
         string system_enum_id FK
-        string source_field_name
-        string source_field_value
+        string system_field_name
         datetime created_date
     }
 
@@ -265,33 +264,31 @@ Defines conclusion logic for reconciliation runs.
 - `expression`
 - `severity`
 
-### MappingDefinition (darpan.mapping.MappingDefinition)
-Defines a named mapping set for system-specific source fields/values.
+### ReconciliationMapping (darpan.mapping.ReconciliationMapping)
+Defines a named mapping set for reconciliation system fields.
 
 **Purpose**
 - Groups mapping entries under a stable name
-- Prevents duplicate mappings via `mappingName`
 
 **Key Fields**
-- `mappingDefinitionId`
+- `reconciliationMappingId`
 - `mappingName`
 - `description`
 - `createdDate`
 - `lastUpdatedDate`
 
-### MappingMember (darpan.mapping.MappingMember)
-Stores a single mapping entry tied to a definition and system enum.
+### ReconciliationMappingMember (darpan.mapping.ReconciliationMappingMember)
+Stores a single mapping entry tied to a mapping and system enum.
 
 **Purpose**
-- Captures system-specific field/value pairs
-- Enables value translation by system
+- Captures system-specific field names
+- Enables field-level mapping by system
 
 **Key Fields**
 - `mappingMemberId`
-- `mappingDefinitionId`
+- `reconciliationMappingId`
 - `systemEnumId` (from `moqui.basic.Enumeration`)
-- `sourceFieldName`
-- `sourceFieldValue`
+- `systemFieldName`
 - `createdDate`
 
 ## What Is Out of Scope (By Design)
